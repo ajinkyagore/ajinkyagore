@@ -11,11 +11,6 @@ Software engineer & indie builder.
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
-### Stats
-
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ajinkyagore&theme=tokyonight)
-![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ajinkyagore&theme=tokyonight)
-
 ### Connect
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ajinkyagore2@gmail.com)
