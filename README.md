@@ -13,8 +13,8 @@ Software engineer & indie builder.
 
 ### Stats
 
-![Ajinkya's GitHub stats](https://github-readme-stats.vercel.app/api?username=ajinkyagore&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ajinkyagore&layout=compact&theme=tokyonight&hide_border=true)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ajinkyagore&theme=tokyonight)
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ajinkyagore&theme=tokyonight)
 
 ### Connect
 
